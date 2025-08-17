@@ -76,3 +76,10 @@
     }
     
 }
+#rozar{
+    background-color: rgba(0, 0, 255, 0.702);
+    padding: 5px;
+    border-radius: 4px;
+    color: white;
+    font-size: 18px;
+}
